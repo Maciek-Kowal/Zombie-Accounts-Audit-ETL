@@ -33,7 +33,7 @@ Silnik analityczny skutecznie przetworzył pełen zbiór danych, krzyżując log
 Narzędzie jest w pełni zautomatyzowane – końcowym efektem działania kodu jest wygenerowanie estetycznego, sformatowanego i pokolorowanego raportu incydentów (wraz ze znormalizowanymi datami), gotowego do przekazania zespołowi Cyber Security.
 
 ## Struktura Repozytorium
-* `System_Audytu.xlsm` - Główny plik aplikacji ze zintegrowanymi makrami.
+* `ETL_Zombie_Accounts_Detector.xlsm` - Główny plik aplikacji ze zintegrowanymi makrami.
 * `silnik_audytowy.vba` - Wyodrębniony kod źródłowy w formacie tekstowym do podglądu z poziomu przeglądarki.
 * `sample_access.log` - Niewielki wycinek logów z Kaggle umożliwiający testowe uruchomienie systemu bez konieczności pobierania pełnego pliku 3 GB.
 
